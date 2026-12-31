@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Новым годом! 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ФОН: снег -->
+  <div class="snow-layer" id="snow-layer"></div>
+
+  <!-- ЭКРАН 1: ВХОД -->
+  <section id="screen-lock" class="screen active">
+    <div class="lock-box">
+      <div class="snowflake">❄️</div>
+      <h1>Этот сайт только для тебя</h1>
+      <p class="hint">Введи секретное слово, чтобы открыть подарок</p>
+      <input type="password" id="password-input" placeholder="Секретное слово..." autocomplete="off">
+      <button id="unlock-btn" class="btn-primary">Открыть 🎁</button>
+      <p id="error-msg" class="error"></p>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 2: ПИСЬМО -->
+  <section id="screen-letter" class="screen">
+    <div class="content-box">
+      <h1 class="gradient-title">С Новым годом, <span id="friend-name">Настя</span>! 🎄</h1>
+
+      <div id="letter-intro">
+        <p class="subtitle">У меня есть для тебя письмо 💌</p>
+        <button id="open-letter-btn" class="btn-primary big">Прочитать письмо</button>
+      </div>
+
+      <div id="letter-content" class="hidden">
+        <div class="letter-paper">
+          <p>Привет, Настюша!</p>
+          <p>Ты читаешь это уже в 2027 году. Но я хочу тебе сказать спасибо за 2026, за 2025 и остальные прошлые года. Ты одна из тех подруг, с которой я поняла, что такое настоящая дружба.</p>
+          <p>Спасибо тебе еще раз за твое присутствие в моей жизни, ведь мы с тобой пережили огонь и воду. Школьные годы были незабываемы благодаря тебе. Помню, как ты мне дала листочек с ответами на математике, когда девочки отвлекли Аместу. Помню, как мы ели в столовой и выпрашивали талоны у всех, а потом нам стали их давать. Помню подготовку к ЕГЭ, тот стресс, ту панику.</p>
+          <p>Да, может быть, 2026 был не самым лучшим годом, но он был лучшим с тобой. И именно благодаря тебе я начала ходить в зал и смогла хоть как-то, но измениться. Спасибо тебе за этот 2026 год.</p>
+          <p>А в новом году я хочу тебе пожелать хорошей учебы, удачи на работе, денег побольше и, конечно же, любви — без неё никуда. И любви не только в плане романтики и парня, но и любви в несколько расширенном смысле: любви к учебе и вообще специальности, на которую ты учишься; любви к работе (я знаю, что ты трудолюбивая), любви и счастья в семье и любви к родным.</p>
+          <p>Спасибо тебе ещё раз за этот год. Увидимся в 2027!</p>
+          <p class="signature">Люблю тебя! ❤️</p>
+        </div>
+
+        <button id="to-memories-btn" class="btn-primary big">Давай вспомним наш 2026 год 📸</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 3: ФОТО-ВОСПОМИНАНИЯ -->
+  <section id="screen-memories" class="screen">
+    <div class="content-box">
+      <h2 class="gradient-title" id="memory-title">Наши моменты 📸</h2>
+      <div class="photos" id="photos-container"></div>
+      <button id="next-memory-btn" class="btn-primary big">Дальше →</button>
+      <p class="step-indicator" id="step-indicator"></p>
+    </div>
+  </section>
+
+  <!-- ЭКРАН 4: ФИНАЛ -->
+  <section id="screen-final" class="screen">
+    <div class="content-box">
+      <h1 class="gradient-title big-title">Спасибо за 2026 ❤️</h1>
+      <p class="subtitle">Увидимся в 2027!</p>
+    </div>
+  </section>
+
+  <!-- КНОПКА МУЗЫКИ -->
+  <button id="music-toggle" class="music-btn" title="Музыка">🔊</button>
+
+  <audio id="bg-music" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
